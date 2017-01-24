@@ -4,7 +4,7 @@ The first row implies browsing and then clicking on the “upload” button, whi
 
 For all the remaining options, one has to click something and then scroll all the way to the bottom to save. These two approaches are not coherent and neither is a good one.
 
-I didn’t even understand at first that the button would upload.
+I didn’t understand at first that the button would upload (there's a bug on the tooltip).
 
 ![screen shot 2017-01-24 at 16 26 50](https://cloud.githubusercontent.com/assets/19879/22258813/ec252724-e25a-11e6-9a4b-81ffc85b4cde.png)
 
