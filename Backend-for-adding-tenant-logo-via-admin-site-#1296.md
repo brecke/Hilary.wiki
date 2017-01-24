@@ -1,5 +1,3 @@
-# Backend for adding tenant logo via admin site #1296
-
 ## Usability problems
 
 The first row implies browsing and then clicking on the “upload” button, which is an action and thus too far wide, which saves the option and we’re done.
