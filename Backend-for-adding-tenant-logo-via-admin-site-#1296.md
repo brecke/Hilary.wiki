@@ -1,8 +1,8 @@
 ## Usability problems
 
-The first row implies browsing and then clicking on the “upload” button, which is an action and thus too far wide, which saves the option and we’re done.
+The first row implies browsing and then clicking on the “upload” button (which is an action and thus too far wide). It saves the preferences and we’re done.
 
-For all the remaining options, one has to click something and then scroll all the way to the bottom to save. These two approaches are not coherent and neither is a good one.
+For all the remaining options on the rows below, one has to click something and then scroll all the way to the bottom to save. These two approaches are not coherent and neither is a good one.
 
 I didn’t understand at first that the button would upload (there's a bug on the tooltip).
 
