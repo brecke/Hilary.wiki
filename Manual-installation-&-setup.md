@@ -263,11 +263,12 @@ Windows has a few extra dependencies that are known to be needed:
 
 #### Get the code
 
-By default, OAE assumes both the [Hilary repository](http://github.com/oaeproject/Hilary) and the [3akai-ux repository](http://github.com/oaeproject/3akai-ux) are siblings in the same directory. If you want to make changes to the code, you will want your own fork of these repositories, which can then be used to push to and send pull requests from. If you are only trying to set up a new OAE instance, the Github repositories below should be sufficient. We now clone both of the repositories. If you have created your own forks of Hilary and 3akai-ux, please substitute the repositories below with your repositories:
+By default, OAE assumes the [3akai-ux repository](http://github.com/oaeproject/3akai-ux) is inside the [Hilary repository](http://github.com/oaeproject/Hilary) as a git submodule. If you want to make changes to the code, you will want your own fork of these repositories, which can then be used to push to and send pull requests from. If you are only trying to set up a new OAE instance, the Github repositories below should be sufficient. We now clone both of the repositories. If you have created your own forks of Hilary and 3akai-ux, please substitute the repositories below with your repositories:
 
 ```
 ~/oae$ git clone git://github.com/oaeproject/Hilary.git
-~/oae$ git clone git://github.com/oaeproject/3akai-ux.git
+~/oae$ git submodule init
+~/oae$ git submodule update
 ```
 
 Please remember that filenames and directories that contain spaces can sometimes result in unstable side-effects. Please ensure all paths are space-free.
