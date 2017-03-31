@@ -266,7 +266,7 @@ Windows has a few extra dependencies that are known to be needed:
 By default, OAE assumes the [3akai-ux repository](http://github.com/oaeproject/3akai-ux) is inside the [Hilary repository](http://github.com/oaeproject/Hilary) as a git submodule. If you want to make changes to the code, you will want your own fork of these repositories, which can then be used to push to and send pull requests from. If you are only trying to set up a new OAE instance, the Github repositories below should be sufficient. We now clone both of the repositories. If you have created your own forks of Hilary and 3akai-ux, please substitute the repositories below with your repositories:
 
 ```
-~/oae$ git clone git://github.com/oaeproject/Hilary.git
+~/oae$ git clone git://github.com/oaeproject/Hilary.git && cd Hilary
 ~/oae$ git submodule init
 ~/oae$ git submodule update
 ```
@@ -275,17 +275,6 @@ Please remember that filenames and directories that contain spaces can sometimes
 
 
 #### Configuration
-
-##### Hosts file
-
-OAE is a multi-tenant system that discriminates the tenant by the host name with which you are accessing the server. In order to support the "Global Tenant" (i.e., the tenant that hosts the administration UI) and a "User Tenant", you will need to have at least 2 different host names that point to your server. To do this, you will need to add the following entries to your `/etc/hosts` file:
-
-```
-127.0.0.1   admin.oae.com
-127.0.0.1   tenant1.oae.com
-```
-
-Where "admin.oae.com" is the hostname that we will use to access the global administration tenant and "tenant1.oae.com" would be one of many potential user tenant hosts.
 
 ##### Hilary config.js
 
@@ -342,3 +331,7 @@ To start it in the background, you can run: `nodemon app.js | node_modules/.bin/
 The server is now running and you can access the administration UI at http://admin.oae.com/!
 
 **Tip:** If you install bunyan as a global dependency with `npm install -g bunyan`, you can start the app instead with 'node app | bunyan'.
+
+--
+
+Now go back to the Setup section on `README.md` to complete the installation!
